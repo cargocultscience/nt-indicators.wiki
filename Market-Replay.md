@@ -26,6 +26,11 @@ From here you can seek to whatever time period you wish, using the slider contro
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/a3c9e9bf-2de9-498c-92d3-35becae9a2a7)
 
+You can also right click on the "playback" dialog and select "Go to..." to get a dialog allow date and time to be specified
+
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/1d3d8e49-7a88-4fe6-97b8-a560ce9cafb7)
+
+
 Your PNL will be reset and you can make live trades against the "playback" account as if you were trading in realtime.
 
 You are also able to speed up the playback using the control here:
