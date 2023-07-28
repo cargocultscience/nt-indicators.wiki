@@ -22,7 +22,7 @@ Then you'll get a dialog like this:
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/b98d7782-2216-414f-976e-24043ea40208)
 
-From here you can see to whatever time period you wish, using the slider control:
+From here you can seek to whatever time period you wish, using the slider control:
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/a3c9e9bf-2de9-498c-92d3-35becae9a2a7)
 
