@@ -1,0 +1,27 @@
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/36194d26-41b4-43af-865b-5f248b0651b4)
+
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/e1f773f4-3a35-4782-9043-505ff9589a50)
+
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/d1305daa-0953-4f70-97b3-52c7d5f14d46)
+
+Once you download a few different dates you should see it show up where I have the red box there
+Now you can connect to the "playback" connection.  (note you will need to disconnect from your other live connections first)
+
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/fe299f26-78c9-4645-9ffd-159d57d5da34)
+
+when you connect to "playback" you will then be able to choose your instrument (es in this case)
+then you'll get a dialog like this
+
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/b98d7782-2216-414f-976e-24043ea40208)
+
+From here you can see to whatever time period you wish, using the slider control:
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/a3c9e9bf-2de9-498c-92d3-35becae9a2a7)
+
+Your PNL will be reset and you can make live trades against the "playback" account as if you were trading in realtime.
+
+You are also able to speed up the playback using the control here
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/7479730b-a715-45f8-824a-df2dd17f40b8)
+
+All the charts and indicators will work the same.
+
+Cargocults "Daily Price Levels" indicator should also work provided you have the date and symbol in your text file that corresponds to the replay date.
