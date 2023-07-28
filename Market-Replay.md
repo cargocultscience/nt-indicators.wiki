@@ -1,4 +1,6 @@
 Navigate to the import market data dialog:
+
+
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/36194d26-41b4-43af-865b-5f248b0651b4)
 
 Import as many symbols and days as you want.  Unfortunately I found no way to do a date range so you will need to manually select the date and hit download per day, per symbol.  For us Apex people this will only work for the futures they support.  Equity symbol tick data download may be coming soon :)
