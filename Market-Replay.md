@@ -31,7 +31,7 @@ You can also right click on the "playback" dialog and select "Go to..." to get a
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/1d3d8e49-7a88-4fe6-97b8-a560ce9cafb7)
 
 
-Your PNL will be reset and you can make live trades against the "playback" account as if you were trading in realtime.
+You will get a new account called "Playback" and your PNL will be reset when you load a new date.  You can make trades against the "playback" account as if you were trading in realtime using regular methods (eg ChartTrader, SuperDOM, etc)
 
 You are also able to speed up the playback using the control here:
 
