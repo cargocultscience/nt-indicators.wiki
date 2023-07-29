@@ -18,7 +18,7 @@ You may store these files anywhere on your windows computer.  You will need to k
 You may use any text editor you wish to edit this file however I recommend the free text editor [Notepad++](https://notepad-plus-plus.org/downloads/)
 
 # Download 
-Download the latest DailyPriceLevels Zip file from the [Releases](nt-indicators/releases) section 
+Download the latest DailyPriceLevels Zip file from the [Releases](https://github.com/cargocultscience/nt-indicators/releases) section 
 
 # Installation
 To install import the DailyPriceLevels.zip file and import the script
