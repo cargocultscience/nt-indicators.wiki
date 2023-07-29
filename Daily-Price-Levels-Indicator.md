@@ -30,17 +30,23 @@ To install import the DailyPriceLevels.zip file and import the script
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/e4bbcbed-1acb-417e-8196-321dfaef4aaf)
 
 # Configuration 
-![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/63d68f91-9315-4266-af18-84c5b3088b13)
+
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/5ba783c7-dbed-4133-8f68-2a6a8a842cb1)
 
 ## LevelFileName
 This needs to be a text file that can be anywhere accessible by your windows machine.
 * see [Datafile](#DataFile) for more details
-![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/6c37af4f-d8d0-4ecb-86d7-8b461e0e467f)
+
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/ba7625eb-44c2-44e4-824c-a8491f6802d2)
+
 * a trick to get the full filename and path is to use [Notepad++](https://notepad-plus-plus.org/downloads/).  Right clock on the filename tab and select
-![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/dac7d407-eeff-493a-ba62-0fec86b3523a)
-* **NOTE** starting with version 1.5.x you can use <symbol> when specifying the filename.  The code will replace the <symbol> section of the filename with the base symbol name of the data series in the chart. 
+
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/1dd24b0d-31b5-4985-8b5a-6c7e7ff1a465)
+
+* **NOTE** starting with version 1.5.x you can use <symbol> when specifying the filename in the chart configuration.  The code will replace the <symbol> section of the filename with the base symbol name of the data series in the chart. 
 ** For example <symbol>_levels.dat as configured below will read es_levels.dat if ES is the underlying data series in your chart. 
 ** Doing this allows you to save and load a template for this indicator config.  **This will allow you to essentially never worry about filenames and paths again for all the charts you ever create!**
+
 
 
 
