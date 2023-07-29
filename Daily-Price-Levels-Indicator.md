@@ -43,17 +43,20 @@ This needs to be a text file that can be anywhere accessible by your windows mac
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/1dd24b0d-31b5-4985-8b5a-6c7e7ff1a465)
 
-* **NOTE** starting with version 1.5.x you can use <symbol> when specifying the filename in the chart configuration.  The code will replace the <symbol> section of the filename with the base symbol name of the data series in the chart. 
+### Dynamic Filename
 
-** For example <symbol>_levels.dat as configured below will read es_levels.dat if ES is the underlying data series in your chart. 
+Starting with version 1.5.x you can use <symbol> when specifying the filename in the chart configuration.  The code will replace the <symbol> section of the filename with the base symbol name of the data series in the chart. 
 
-** Doing this allows you to save and load a template for this indicator config.  **This will allow you to essentially never worry about filenames and paths again for all the charts you ever create!**
+* For example <symbol>_levels.dat as configured below will read es_levels.dat if ES is the underlying data series in your chart. 
 
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/16ffa9b4-2111-4101-bef6-57b97a36bc80)
 
+* Doing this allows you to save and load a template for this indicator config.  **This will allow you to essentially never worry about filenames and paths again for all the charts you ever create!**
 
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/e4691b2a-c3a0-4703-8f3c-b216f7e73553)
 
-
-## Other config options
+## Other Config Options
+The rest of the configurable elements for this indicator simply deal with traditional line type options (line width, color, opacity, etc)
 
 ### SuperDOM
 This indicator will also work in the SuperDOM!  Simply right click on the SuperDom and select "Indicators..."
@@ -63,9 +66,6 @@ This indicator will also work in the SuperDOM!  Simply right click on the SuperD
 Configure the indicator in the same way as for your chart.  Once configured the indicator will be displayed in this fashion:
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/012694cc-e200-4aac-a0f8-ab8c7de5d569)
-
-### Other config options
-* Level Scale Factor - this was something i experimented with.  The idea was to plot SPY levels on an ES chart using a scale factor.  I have since abandoned this appraoch and favor connecting to ThinkOrSwim for equity data and plotting the values directly in another pane or separate chart.
 
 ### Notes
 * You can add to the text file without reloading the indicator.  This works provided you do not exceed 25 levels.   In the event that you exceed 25 levels you will need to reload the indicator.  The easiest way to do this I have found is hitting 'F5'
