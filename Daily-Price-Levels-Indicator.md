@@ -44,7 +44,9 @@ This needs to be a text file that can be anywhere accessible by your windows mac
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/1dd24b0d-31b5-4985-8b5a-6c7e7ff1a465)
 
 * **NOTE** starting with version 1.5.x you can use <symbol> when specifying the filename in the chart configuration.  The code will replace the <symbol> section of the filename with the base symbol name of the data series in the chart. 
+
 ** For example <symbol>_levels.dat as configured below will read es_levels.dat if ES is the underlying data series in your chart. 
+
 ** Doing this allows you to save and load a template for this indicator config.  **This will allow you to essentially never worry about filenames and paths again for all the charts you ever create!**
 
 
