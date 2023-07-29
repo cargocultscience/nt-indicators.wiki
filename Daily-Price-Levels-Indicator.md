@@ -44,7 +44,7 @@ This needs to be a text file that can be anywhere accessible by your windows mac
 
 Starting with version 1.5.x you can use ```<symbol>``` when specifying the filename in the chart configuration.  The code will replace the ```<symbol>``` section of the filename with the base symbol name of the data series in the chart. 
 
-* For example <symbol>_levels.dat as configured below will read es_levels.dat if ES is the underlying data series in your chart. 
+* For example ```<symbol>_levels.dat``` as configured below will read ```es_levels.dat``` if ES is the underlying data series in your chart. 
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/16ffa9b4-2111-4101-bef6-57b97a36bc80)
 
