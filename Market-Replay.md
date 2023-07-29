@@ -39,4 +39,4 @@ You are also able to speed up the playback using the control here:
 
 All the charts and indicators will work the same.
 
-[Cargocult's "Daily Price Levels"](https://github.com/cargocultscience/nt-indicators/releases) indicator should also work provided you have the date and symbol in your text file that corresponds to the replay date.
+[Cargocult's "Daily Price Levels"](Daily-Price-Levels-Indicator) indicator should also work provided you have the date and symbol in your text file that corresponds to the replay date.
