@@ -33,15 +33,9 @@ To install import the DailyPriceLevels.zip file and import the script
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/63d68f91-9315-4266-af18-84c5b3088b13)
 
 ### LevelFileName
-This needs to be a text file that can be anywhere accessable by your windows machine.  
-The format of the file is 
+This needs to be a text file that can be anywhere accessible by your windows machine.  
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/6c37af4f-d8d0-4ecb-86d7-8b461e0e467f)
 
-For example if we create a file "es_example_levels.csv"
-```
-date | levels
-2023-07-19 | 4580, 4600.50, 4610.25
-```
-You should see the following:
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/7f486dc4-05cb-44c8-a12c-59931c6ce8b2)
 
