@@ -1,8 +1,3 @@
-  - [LevelFileName](#levelfilename)
-  - [SuperDOM](#superdom)
-  - [Other config options](#other-config-options)
-  - [Notes](#notes)
-
 # Datafile
 The datafile is a simple text file of the following format:
 ```
