@@ -1,3 +1,5 @@
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/b859c8be-db5f-432a-9084-7dcf59f042dd)
+
 # Datafile
 The datafile is a simple text file of the following format:
 ```
