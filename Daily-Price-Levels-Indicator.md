@@ -32,12 +32,20 @@ To install import the DailyPriceLevels.zip file and import the script
 # Configuration 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/63d68f91-9315-4266-af18-84c5b3088b13)
 
-### LevelFileName
-This needs to be a text file that can be anywhere accessible by your windows machine.  
+## LevelFileName
+This needs to be a text file that can be anywhere accessible by your windows machine.
+* see [Datafile](#DataFile) for more details
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/6c37af4f-d8d0-4ecb-86d7-8b461e0e467f)
+* a trick to get the full filename and path is to use [Notepad++](https://notepad-plus-plus.org/downloads/).  Right clock on the filename tab and select
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/dac7d407-eeff-493a-ba62-0fec86b3523a)
+* **NOTE** starting with version 1.5.x you can use <symbol> when specifying the filename.  The code will replace the <symbol> section of the filename with the base symbol name of the data series in the chart. 
+** For example <symbol>_levels.dat as configured below will read es_levels.dat if ES is the underlying data series in your chart. 
+** Doing this allows you to save and load a template for this indicator config.  **This will allow you to essentially never worry about filenames and paths again for all the charts you ever create!**
 
 
-![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/7f486dc4-05cb-44c8-a12c-59931c6ce8b2)
+
+
+## Other config options
 
 ### SuperDOM
 This indicator will also work in the SuperDOM!  Simply right click on the SuperDom and select "Indicators..."
