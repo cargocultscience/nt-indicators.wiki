@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fimgur.com%2Fgallery%2FM5I9m&psig=AOvVaw2Pm8tEarbPa9NIthUl5dBu&ust=1690741853027000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCKDj9q7GtIADFQAAAAAdAAAAABAF)
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/3e3d1291-2b22-4fa9-846c-8f6dd861d72c)
