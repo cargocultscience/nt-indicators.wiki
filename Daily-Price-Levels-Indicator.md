@@ -36,13 +36,13 @@ This needs to be a text file that can be anywhere accessible by your windows mac
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/ba7625eb-44c2-44e4-824c-a8491f6802d2)
 
-* a trick to get the full filename and path is to use [Notepad++](https://notepad-plus-plus.org/downloads/).  Right clock on the filename tab and select
+* a trick to get the full filename and path is to use [Notepad++](https://notepad-plus-plus.org/downloads/).  Right click on the filename tab and select
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/1dd24b0d-31b5-4985-8b5a-6c7e7ff1a465)
 
 ### Dynamic Filename
 
-Starting with version 1.5.x you can use <symbol> when specifying the filename in the chart configuration.  The code will replace the <symbol> section of the filename with the base symbol name of the data series in the chart. 
+Starting with version 1.5.x you can use ```<symbol>``` when specifying the filename in the chart configuration.  The code will replace the ```<symbol>``` section of the filename with the base symbol name of the data series in the chart. 
 
 * For example <symbol>_levels.dat as configured below will read es_levels.dat if ES is the underlying data series in your chart. 
 
