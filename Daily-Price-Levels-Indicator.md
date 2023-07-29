@@ -10,7 +10,7 @@ yyyy-mm-dd | p1, p2, p3, p5, p6, p7
 * you may have as many levels as you wish in this file
 
 Because there is no symbol specified in the file:
-* saving one file per symbol 
+* save one file per symbol 
 * include the symbol somewhere in the filename (eg for es data es_levels.dat would be a logical filename)
 
 You may store these files anywhere on your windows computer.  You will need to know the full path (including directory) of the files you wish to use with this indicator.  
