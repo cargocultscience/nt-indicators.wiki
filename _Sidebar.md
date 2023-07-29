@@ -1,1 +1,1 @@
-![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/3e3d1291-2b22-4fa9-846c-8f6dd861d72c)
+<div class="tenor-gif-embed" data-postid="21341566" data-share-method="host" data-aspect-ratio="1.77778" data-width="100%"><a href="https://tenor.com/view/stonks-gif-21341566">Stonks GIF</a>from <a href="https://tenor.com/search/stonks-gifs">Stonks GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
