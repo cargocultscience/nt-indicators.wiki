@@ -58,7 +58,7 @@ Starting with version 1.5.x you can use <symbol> when specifying the filename in
 ## Other Config Options
 The rest of the configurable elements for this indicator simply deal with traditional line type options (line width, color, opacity, etc)
 
-### SuperDOM
+# SuperDOM
 This indicator will also work in the SuperDOM!  Simply right click on the SuperDom and select "Indicators..."
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/27ce1814-6ef0-4bcc-87bd-a3f876c90d8e)
@@ -67,9 +67,11 @@ Configure the indicator in the same way as for your chart.  Once configured the 
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/012694cc-e200-4aac-a0f8-ab8c7de5d569)
 
-### Notes
-* You can add to the text file without reloading the indicator.  This works provided you do not exceed 25 levels.   In the event that you exceed 25 levels you will need to reload the indicator.  The easiest way to do this I have found is hitting 'F5'
-* If you experience problems check the NT8 log tab.  Here is an example of what you will see if the level file does not exist ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/148143ed-ac9c-4d33-9c4a-6bd792cc00ce)
+# Notes
+You can add to the text file without reloading the indicator.  This works provided you do not exceed 25 levels.   In the event that you exceed 25 levels you will need to reload the indicator.  The easiest way to do this I have found is hitting 'F5'
+
+# Debugging
+If you experience problems check the NT8 log tab.  Here is an example of what you will see if the level file does not exist ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/148143ed-ac9c-4d33-9c4a-6bd792cc00ce)
 
 
 
