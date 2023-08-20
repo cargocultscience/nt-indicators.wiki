@@ -52,6 +52,17 @@ Starting with version 1.5.x you can use ```<symbol>``` when specifying the filen
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/e4691b2a-c3a0-4703-8f3c-b216f7e73553)
 
+## Data Carry Forward
+Often, you will have data for yesterday but not yet for today.  In cases like this it is nice to be able to propagate data for the current day using previous day levels.  Starting with version 1.6.0, this is now possible using the following option
+
+![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/ead75fad-d61e-44f8-8bab-9ecd1e5011f6)
+
+* 1 is the default and will allow for one day of look back 
+* 0 will not allow any lookback to occur.  If you are missing data for the day, no lines will be drawn
+* there is no limit to the number of days allowed for look back
+* lookback will work in market replay mode
+* you may give a different line color to data that is carried forward using the option shown
+
 ### Other Config Options
 The rest of the configurable elements for this indicator simply deal with traditional line type options (line width, color, opacity, etc)
 
