@@ -64,7 +64,8 @@ Often, you will have data for yesterday but not yet for today.  In cases like th
 * you may give a different line color to data that is carried forward using the option shown
 
 ### Other Config Options
-The rest of the configurable elements for this indicator simply deal with traditional line type options (line width, color, opacity, etc)
+* line type options (line width, color, opacity, etc)
+* verbose logging - leave this off unless you are curious, or to provide someone helping you with a problem more information.
 
 ## SuperDOM
 This indicator will also work in the SuperDOM!  Simply right click on the SuperDom and select "Indicators..."
