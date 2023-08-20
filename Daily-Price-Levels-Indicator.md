@@ -52,7 +52,7 @@ Starting with version 1.5.x you can use ```<symbol>``` when specifying the filen
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/e4691b2a-c3a0-4703-8f3c-b216f7e73553)
 
-## Data Carry Forward
+### Data Carry Forward
 Often, you will have data for yesterday but not yet for today.  In cases like this it is nice to be able to propagate data for the current day using previous day levels.  Starting with version 1.6.0, this is now possible using the following option
 
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/ead75fad-d61e-44f8-8bab-9ecd1e5011f6)
