@@ -1,7 +1,8 @@
 ![image](https://github.com/cargocultscience/nt-indicators/assets/28972498/b859c8be-db5f-432a-9084-7dcf59f042dd)
 
 ## Datafile
-The datafile is a simple text file of the following format:
+The datafile is a simple text file in one of the two formats:
+### Single symbol per file format
 ```
 date | levels
 yyyy-mm-dd | p1, p2, p3, p4
@@ -11,9 +12,18 @@ yyyy-mm-dd | p1, p2, p3, p5, p6, p7
 * you may have as many dates as you wish in this file
 * you may have as many levels as you wish in this file
 
-Because there is no symbol specified in the file:
-* save one file per symbol 
-* include the symbol somewhere in the filename (eg for es data es_levels.dat would be a logical filename)
+### Multiple symbol per file format
+```
+date | symbol | levels
+yyyy-mm-dd | symbol1 | p1, p2, p3, p4
+yyyy-mm-dd | symbol2 | p1, p2, p3, p5, p6, p7
+```
+* first line (header) of the file will always be ignored
+* you may have as many dates as you wish in this file
+* you may have as many symbols as you wish in this file
+* you may have as many levels as you wish in this file
+
+The indicator code will parse your header and determine which version of the file you have.
 
 You may store these files anywhere on your windows computer.  You will need to know the full path (including directory) of the files you wish to use with this indicator.  
 
